@@ -1,3 +1,3 @@
-url: "https://sbadahdah.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://sbadahdah.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 baseurl: "/Portfolio" # the subpath of your site, e.g. /blog
 title: "Safiyah's Portfolio" # the name of your site, e.g. ACME Corp.
