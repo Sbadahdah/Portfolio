@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <title> </title>
+    <link href="assets/img/sb-favicon.png" rel="icon">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14/swiper-bundle.min.js"></script>
+  </head>
+  <body>
+    <div class="main-content">
+      <div class="button-container">
+      <button class="button" onclick="window.location.href='/about-me.html'">
+        <img src="/assets/images/about-me.png" alt="About Me" width="60">
+      </button>
+      <button class="button" onclick="window.location.href='/resume.html'">
+        <img src="/assets/images/resume.png" alt="Resume" width="60">
+      </button>
+      <button class="button" onclick="window.location.href='/projects.html'">
+        <img src="/assets/images/projects.png" alt="Projects" width="60">
+      </button>
+      </div>
+      <div class="browser-container">
+    <div class="browser">
+      <span class="border-title">
+        <span>Projects - Brand U</span>
+        <button class="red-circle" onclick="window.location.href='/'">
+        </button>
+      </span>
+        <div class="project-container">
+          <div class="project-details">
+            <iframe class="project-video" src="https://www.youtube.com/embed/LGEQRAHJcMs?si=zp7csW2aDy8jHGjp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+          </div>
+          <div class="project-info">
+            <h3>Project information</h3>
+            <ul>
+            <li><strong>Category</strong>: Motion Design</li>
+            <li><strong>Project date</strong>: Spring 2023</li>
+            <li><strong>Project URL</strong>: <a href="https://youtu.be/LGEQRAHJcMs" target="_blank">https://youtu.be/LGEQRAHJcMs</a></li>
+            <li><strong>Creative Brief</strong>: <a href="assets/docs/projects/BrandUCreativeBrief_SafiyahBadahdah.pdf" target="_blank">BrandU Creative Brief</a></li>
+            <li><strong>Description</strong>: In this project, I dove deep into the essence of my personal brand, fusing my passion for computer science with a sprinkle of science fiction allure. Drawing inspiration from iconic scenes like those in the "Matrix" and classic coding visuals, I crafted a captivating 5-30-second video showcasing my brand logotype. With a palette of greens, blacks, and off-whites reminiscent of vintage computer screens, paired with a blend of old-school typing sounds and futuristic tones, the piece encapsulates the essence of coding and computer science. Through meticulous storyboarding and attention to detail in After Effects, I brought to life a dynamic narrative that speaks to both my technical expertise and creative flair.</li>
+            </ul>
+          </div>
+      </div>
+    </div>
+  </div>
+
+    </div>
+    <script>
+      const swiper = new Swiper('.swiper', {
+        speed: 400,
+        loop: true,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          type: 'bullets',
+          clickable: true
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+    });
+    </script>
+  </body>
+  <footer>
+    <a href="https://github.com/Sbadahdah" target="_blank" rel="noopener noreferrer"><img class="logo" src="/assets/images/github-logo-round.png" alt="GitHub Link" width="58"></a>
+    <a href="https://www.linkedin.com/in/safiyah-badahdah-7688591b3/" target="_blank" rel="noopener noreferrer"><img class="logo" src="/assets/images/linkdin-logo-no-box.png" alt="Linkdin Link" width="58"></a>
+    <a href="mailto:badahdahsafiyah@gmail.com" target="_blank" rel="noopener noreferrer"><img class="logo" src="/assets/images/email.png" alt="Email Link - badahdahsafiyah@gmail.com" width="58"></a>
+  </footer>
+</html>

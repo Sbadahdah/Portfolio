@@ -1,0 +1,242 @@
+body {
+  margin: 0;
+  /* background: #C2E9BF; */
+  /* background-image: url("/assets/images/background.jpg");
+  background-size: cover;
+  background-position: center; */
+    background-color: rgba(132, 139, 121, 0.5);
+  background-image: 
+    linear-gradient(to right, rgba(132, 139, 121, 1) 2px, transparent 2px),
+    linear-gradient(to bottom, rgba(132, 139, 121, 1) 2px, transparent 2px);
+  background-size: 48px 48px;
+  color: #000000;
+  font-family: "Space Mono", "Roboto Mono", ui-monospace, monospace;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-content {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: row; 
+}
+
+h2 {
+  width: 100%;
+  align-content: center;
+  font-size: 50px;
+}
+
+h4 {
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+.button-container {
+  width: 15%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.button {
+  padding: 10px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  width: 100%;
+  padding: 10px 0;
+  background-color: rgba(132, 139, 121, 1);
+  text-align: center;
+  box-sizing: border-box;
+  position: fixed;
+  bottom: 0;
+}
+
+.logo {
+  border: 3px solid #000000; 
+  border-radius: 10px; 
+  box-sizing: border-box; 
+  padding: 4px;
+}
+
+/* Browser-like container styles */
+.browser-container {
+  padding: 25px;
+  width: 85%;
+  height: 80%;
+}
+
+.browser {
+  height: 90%;
+  padding: 0 24px 24px 24px; 
+  background-color: #ffffff;
+  border: 2px solid 	#22311d;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  overflow-y: auto;
+}
+
+.browser .border-title {
+  position: sticky;
+  top: 0;
+  background-color:#22311d; 
+  margin: 0 -24px 24px -24px; 
+  padding: 6px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: semibold;
+  color: #ffffff;
+  z-index: 10; 
+}
+
+.browser h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.browser .red-circle {
+  width: 15px;
+  height: 15px;
+  background-color: #FF6B6B;
+  border: 2px solid #FF6B6B;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* About Me Content Styles */
+.about-me-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-me-image-container {
+  display: flex;
+  margin-bottom: 20px;
+  height: 100%;
+}
+
+.about-me-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 20%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  border: 2px solid #000000;
+}
+
+.about-me-intro-container {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+}
+
+.about-me-intro {
+  width: 100%;
+  height: 100%;
+  align-content: center;
+}
+
+.about-me-text {
+  padding: "5px 20px";
+}
+
+/* Projects Styles */
+.image-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.image-row img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.hover-highlight {
+  cursor: pointer;
+  transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+.hover-highlight:hover {
+  filter: brightness(1.12); /* Increases brightness by 12% */
+  transform: scale(1.02);   /* Optional: adds a subtle lift */
+}
+
+.project-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.project-info {
+  width: 50%;
+  padding: 20px;
+  margin-left: 10px;
+  box-shadow: 0px 0 30px rgba(5, 13, 24, 0.08);
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+h3 {
+  font-weight: 700;
+  font-size: 20px;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 10px;
+}
+
+.project-details {
+  width: 50%;
+}
+
+.swiper-container {
+  width: 100%;
+}
+
+.swiper {
+  width: 100%;
+  height: auto;
+  --swiper-navigation-size: 30px;
+}
+
+.swiper .swiper-wrapper {
+  width: 100%;
+  height: 100%;
+  align-items: center;
+}
+
+.swiper .swiper-button-prev, .swiper .swiper-button-next {
+  color: #000000;
+}
+
+.swiper .swiper-pagination-bullet {
+  background-color: #000000;
+}
+
+.swiper-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.project-video {
+  width: 100%;
+  min-height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+/*# sourceMappingURL=main.css.map */
