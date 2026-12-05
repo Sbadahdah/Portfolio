@@ -7,12 +7,11 @@ title: Safiyah Badahdah - About Me
     <div class="browser">
       <span class="border-title">
         <span>About Me</span>
-        <button class="red-circle" onclick="window.location.href='/'">
-        </button>
+        <a class="red-circle" href="{{'/'| relative_url}}"></a>
       </span>
       <div class="about-me-content">
         <div class="about-me-image-container">
-        <img class="about-me-image" src="/assets/images/about-me-img.jpeg" alt="Photo of Safiyah">
+        <img class="about-me-image" src="assets/images/about-me-img.jpeg" alt="Photo of Safiyah">
         <div class="about-me-intro-container">
             <div class="about-me-intro">
                 <div style="font-size: 45px;">

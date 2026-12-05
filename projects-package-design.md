@@ -6,17 +6,16 @@ title: Safiyah Badahdah - Projects - Package Design
     <div class="browser">
       <span class="border-title">
         <span>Projects - Package Design</span>
-        <button class="red-circle" onclick="window.location.href='/'">
-        </button>
+        <a class="red-circle" href="{{ '/' | relative_url }}"></a>
       </span>
         <div class="project-container">
           <div class="project-details">
             <div class="swiper-container">
               <div class="swiper">
                 <div class="swiper-wrapper">
-                  <div class="swiper-slide"><img src="/assets/images/projects/CrystalGlossA.png" alt=""></div>
-                  <div class="swiper-slide"><img src="/assets/images/projects/CrystalGlossBiggerBot.png" alt=""></div>
-                  <div class="swiper-slide"><img src="/assets/images/projects/CrystalGlossOuterBox copy.jpg" alt=""></div>
+                  <div class="swiper-slide"><img src="assets/images/projects/CrystalGlossA.png" alt=""></div>
+                  <div class="swiper-slide"><img src="assets/images/projects/CrystalGlossBiggerBot.png" alt=""></div>
+                  <div class="swiper-slide"><img src="assets/images/projects/CrystalGlossOuterBox copy.jpg" alt=""></div>
                 </div>
                 <div class="swiper-pagination"></div>
                 <div class="swiper-button-prev"></div>

@@ -6,8 +6,7 @@ title: Safiyah Badahdah - Projects - Brand U
     <div class="browser">
       <span class="border-title">
         <span>Projects - Brand U</span>
-        <button class="red-circle" onclick="window.location.href='/'">
-        </button>
+        <a class="red-circle" href="{{ '/' | relative_url }}"></a>
       </span>
         <div class="project-container">
           <div class="project-details">

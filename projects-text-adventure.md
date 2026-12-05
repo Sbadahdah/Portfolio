@@ -6,8 +6,7 @@ title: Safiyah Badahdah - Projects - Text Adventure
     <div class="browser">
       <span class="border-title">
         <span>Projects - Text Adventure</span>
-        <button class="red-circle" onclick="window.location.href='/'">
-        </button>
+        <a class="red-circle" href="{{ '/' | relative_url }}"></a>
       </span>
         <div class="project-container">
           <!-- <div class="project-details">

@@ -7,8 +7,7 @@ title: Safiyah Badahdah - Projects
     <div class="browser">
       <span class="border-title">
         <span>Projects</span>
-        <button class="red-circle" onclick="window.location.href='/'">
-        </button>
+        <a class="red-circle" href="{{ '/' | relative_url }}"></a>
       </span>
       <div classes="image-row">
           <a href="projects-package-design.html"><img src="assets/images/projects/PackageDesign.png" class="hover-highlight" alt="Project Design" width="300"></a>
